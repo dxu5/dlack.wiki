@@ -45,8 +45,8 @@
 | `updated_at` | datetime  | not null                       |
 
 - `author_id` references `users`
-- `messageable_type` is targeted towards `Channel`
-- `messageable_id` references `Channel`
+- `messageable_type` is targeted towards `Channel`(Bonus)
+- `messageable_id` references `Channel`(Bonus)
 
 ## `Channels`
 
