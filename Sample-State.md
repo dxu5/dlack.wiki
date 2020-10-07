@@ -56,6 +56,8 @@
   },
   session:{
      currentUserId: 1,
+  },
+  ui: {
      currentChannelId: 25
   }
 }
