@@ -17,7 +17,7 @@
 - index on `email, unique: true`
 - index on `session_token, unique: true`
 
-## `Availabilities Joins Table`
+## `User Channels Joins Table`
 
 | column name  | data type | details                        |
 | :----------- | :-------: | :----------------------------- |
@@ -39,14 +39,15 @@
 | `id`         |  integer  | not null, primary key          |
 | `body`       |  text     | not null                       |
 | `author_id`  |  integer  | not null, indexed, foreign key |
-| `messageable_id`  |  integer  | not null, indexed, foreign key |
-| `messageable_type`  |  string  | not null                 |
+| `channel_id`  |  integer  | not null, indexed, foreign key |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
 - `author_id` references `users`
-- `messageable_type` is targeted towards `Channel`(Bonus)
-- `messageable_id` references `Channel`(Bonus)
+- `channel_id` references `channels`
+- index on `user_id
+- index on `channel_id
+
 
 ## `Channels`
 
