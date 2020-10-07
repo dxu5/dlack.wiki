@@ -1,6 +1,6 @@
 # Postgres Database Schema
 
-## `Users`
+## `users`
 
 | column name       | data type | details                   |
 | :---------------- | :-------: | :------------------------ |
@@ -17,7 +17,7 @@
 - index on `email, unique: true`
 - index on `session_token, unique: true`
 
-## `User Channels Joins Table`
+## `user_channels Joins Table`
 
 | column name  | data type | details                        |
 | :----------- | :-------: | :----------------------------- |
@@ -32,7 +32,7 @@
 - index on `user_id, unique: true`
 - index on `channel_id, unique: true`
 
-## `Messages`
+## `messages`
 
 | column name  | data type | details                        |
 | :----------- | :-------: | :----------------------------- |
@@ -49,7 +49,7 @@
 - index on `channel_id
 
 
-## `Channels`
+## `channels`
 
 | column name  | data type | details                        |
 | :----------- | :-------: | :----------------------------- |
