@@ -51,6 +51,11 @@
       }
     },
     userChannels: {
+      6:{
+         id: 6,
+         userId: 1,
+         channelId: 11
+      }
       8: {
         id: 8,
         userId: 1,
@@ -63,7 +68,7 @@
       }
       25: {
         id: 25,
-        userId: 23
+        userId: 23,
         channelId: 11
       }
     },
