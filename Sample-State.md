@@ -50,6 +50,23 @@
         channelId: 11
       }
     },
+    userChannels: {
+      8: {
+        id: 8,
+        userId: 1,
+        channelId: 25,
+      },
+      12:{
+        id: 12,
+        userId: 20,
+        channelId: 25,
+      }
+      25: {
+        id: 25,
+        userId: 23
+        channelId: 11
+      }
+    },
   },
   errors: {
     session: ["Incorrect username/password combination"],
@@ -58,7 +75,8 @@
      currentUserId: 1,
   },
   ui: {
-     currentChannelId: 25
+     currentChannelId: 25,
+     modals: true/false
   }
 }
 ```
