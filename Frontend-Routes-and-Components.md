@@ -18,10 +18,8 @@ Unprotected Routes
   + `SignupForm`
 
 Protected Routes
-+ `/workspace`
++ `/channel/:id`
+  + wildcard :id corresponds to id of current channel being shown
   + `General` channel will be the default shown
     + All other channels will be shown by click and will reside in either `ChannelIndexContainer` or `DirectMessageContainer`
-+ `/channels/new`
-  + Will render `ChannelFormContainer`
-+ `/directmessages/new`
-  + Will render `DirectMessageFormContainer`
++ modal will be available for logged in users to create a channel or direct message and will route to the new channel id url
