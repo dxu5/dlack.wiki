@@ -65,7 +65,7 @@
         id: 12,
         userId: 20,
         channelId: 25,
-      }
+      },
       25: {
         id: 25,
         userId: 23,
