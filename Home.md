@@ -7,5 +7,5 @@ Welcome to the Dlack wiki!
 + [MVP list](mvp-list)
 + [Database Schema](database-schema)
 + [Sample State](sample-state)
-+ [Frontend routes and components](frontend-routes)
++ [Frontend routes and components](frontend-routes-and-components)
 + [Backend routes](backend-routes)
