@@ -61,4 +61,3 @@
 
 - Will be related to availabilities via associations
 - Will have many available users that can access each channel
-- Polymorphic associations will be present from messages table type
