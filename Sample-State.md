@@ -4,17 +4,14 @@
     users: {
       1: {
         id: 1,
-        email: "derek.j.xu@gmail.com",
         username: "dxu5",
       },
       20: {
         id: 20,
-        email: "yolanda@email.com",
         username: "yolandabuffs",
       },
       23: {
         id: 23,
-        email: "diluc@email.com",
         username: "dilucc4rry",
       }
     },
