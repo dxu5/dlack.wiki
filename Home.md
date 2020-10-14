@@ -2,7 +2,7 @@ Welcome to the Dlack wiki!
 
 # Dlack Design Documents
 
-[Dlack Live](https://dlack.herokuapp.com/#/)
+[Dlack Live]()
 
 + [MVP list](mvp-list)
 + [Database Schema](database-schema)
